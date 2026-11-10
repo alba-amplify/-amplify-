@@ -5,7 +5,7 @@ Cuatro landings estáticas (HTML sin build), una por carpeta. Cada carpeta es un
 | Carpeta | Producto | Precio |
 |---|---|---|
 | `starter/` | Amplify Starter | 49 € |
-| `masterclass/` | Masterclass en directo (30 nov – 3 dic) | 297 € |
+| `masterclass/` | Intensivo «2 días para construir tu marca personal» (9 y 10 dic) | 297 € |
 | `amplify/` | Amplify | 997 € |
 | `plus/` | Amplify Plus | 2.500 € |
 
